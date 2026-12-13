@@ -1,0 +1,224 @@
+/* ============================================================
+   BILLIO — Reconstructed stylesheet
+   Custom component styles that complement the Tailwind utilities
+   (Tailwind Play CDN is loaded inline in each page <head>).
+   Ported from billio.co.id MainLayout + app build, with the
+   Vue scope hashes removed so they apply to plain static HTML.
+   ============================================================ */
+
+:root {
+  --billio-primary: #38b6ff;
+  --billio-primary-dark: #0284c7;
+  --billio-primary-deep: #0369a1;
+  --billio-surface-alt: #f8fafc;
+  --billio-text-dark: #1e293b;
+  --billio-text-muted: #64748b;
+  --billio-border-light: #e2e8f0;
+}
+
+* { -webkit-tap-highlight-color: transparent; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--billio-text-dark);
+  background: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ---------- Navbar (ported from MainLayout component) ---------- */
+.billio-navbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 999;
+  background: #fffffff2;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(0, 0, 0, .07);
+  transition: all .3s ease;
+  height: 68px; max-height: 68px;
+}
+.billio-navbar--open { height: auto !important; max-height: none !important; }
+.billio-navbar--scrolled {
+  background: #fffffffa;
+  border-color: #e2e8f0;
+  box-shadow: 0 2px 20px #0000000f;
+}
+.billio-navbar__inner {
+  max-width: 1280px; margin: 0 auto; padding: 0 24px;
+  height: 68px; display: flex; align-items: center;
+  justify-content: space-between; gap: 20px;
+}
+.billio-navbar__logo { flex-shrink: 0; display: flex; align-items: center; }
+.billio-navbar__logo img { height: 38px; width: auto; transition: transform .2s; }
+.billio-navbar__logo:hover img { transform: scale(1.04); }
+.billio-navbar__nav { display: flex; align-items: center; gap: 4px; flex: 1; justify-content: center; }
+.billio-navbar__link {
+  position: relative; padding: 8px 14px; font-size: 14px; font-weight: 500;
+  color: #374151; text-decoration: none; border-radius: 8px;
+  transition: color .2s, background .2s; white-space: nowrap;
+}
+.billio-navbar__link::after {
+  content: ""; position: absolute; bottom: 4px; left: 14px; right: 14px;
+  height: 2px; background: var(--billio-primary); border-radius: 2px;
+  transform: scaleX(0); transform-origin: left; transition: transform .25s ease;
+}
+.billio-navbar__link:hover { color: var(--billio-primary); background: rgba(56, 182, 255, .08); }
+.billio-navbar__link:hover::after { transform: scaleX(1); }
+.billio-navbar__link--active { color: var(--billio-primary); font-weight: 700; background: rgba(56, 182, 255, .08); }
+.billio-navbar__link--active::after { transform: scaleX(1); }
+.billio-navbar__actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+
+.billio-lang { position: relative; }
+.billio-lang__btn {
+  display: flex; align-items: center; gap: 5px; padding: 7px 12px;
+  font-size: 12px; color: #4b5563; background: transparent;
+  border: 1px solid #e5e7eb; border-radius: 8px; cursor: pointer;
+  transition: all .2s;
+}
+.billio-lang__btn svg { transition: transform .2s; }
+.billio-lang__btn:hover { border-color: var(--billio-primary); color: var(--billio-primary); }
+.billio-lang__btn[aria-expanded="true"] svg { transform: rotate(180deg); }
+.billio-lang__dropdown {
+  position: absolute; top: calc(100% + 8px); right: 0; min-width: 160px;
+  background: #fff; border-radius: 14px; box-shadow: 0 8px 32px #0000001f;
+  border: 1px solid #f0f0f0; padding: 6px; z-index: 100;
+}
+.billio-lang__option {
+  display: flex; align-items: center; gap: 10px; width: 100%;
+  padding: 10px 12px; font-size: 13px; font-weight: 500; color: #374151;
+  background: transparent; border: none; border-radius: 10px;
+  cursor: pointer; text-align: left; transition: all .15s;
+}
+.billio-lang__option:hover { background: rgba(56, 182, 255, .08); color: var(--billio-primary); }
+.billio-lang__option--active { background: rgba(56, 182, 255, .12); color: var(--billio-primary); font-weight: 700; }
+
+.billio-navbar__cta {
+  display: inline-flex; align-items: center; gap: 7px; padding: 9px 20px;
+  font-size: 13px; font-weight: 700; color: #fff;
+  background: linear-gradient(135deg, var(--billio-primary), var(--billio-primary-dark));
+  border-radius: 10px; text-decoration: none; border: none; cursor: pointer;
+  box-shadow: 0 4px 14px rgba(56, 182, 255, .35); transition: all .2s; white-space: nowrap;
+}
+.billio-navbar__cta:hover {
+  background: linear-gradient(135deg, #0ea5e9, var(--billio-primary-deep));
+  transform: translateY(-1px); box-shadow: 0 6px 20px rgba(56, 182, 255, .45);
+}
+
+.billio-hamburger {
+  display: none; align-items: center; justify-content: center;
+  width: 38px; height: 38px; border-radius: 9px;
+  border: 1px solid rgba(0, 0, 0, .08); background: #f8fafc; color: #1e293b;
+  cursor: pointer; transition: all .2s ease;
+}
+.billio-hamburger:hover { border-color: var(--billio-primary); color: var(--billio-primary); background: rgba(56, 182, 255, .08); }
+.billio-hamburger.is-open { background: rgba(56, 182, 255, .08); color: var(--billio-primary); border-color: var(--billio-primary); }
+
+.billio-mobile-menu {
+  display: none; flex-direction: column; background: #fff;
+  border-top: 1px solid #f0f0f0; padding: 8px 16px 20px;
+  box-shadow: 0 16px 32px #0000001a;
+}
+.billio-navbar--open .billio-mobile-menu { display: flex; animation: menuSlideDown .25s cubic-bezier(.16, 1, .3, 1) both; }
+@keyframes menuSlideDown { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: translateY(0); } }
+.billio-mobile-menu__links { display: flex; flex-direction: column; gap: 2px; }
+.billio-mobile-menu__link {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 14px; font-size: 15px; font-weight: 600; color: #374151;
+  text-decoration: none; border-radius: 10px; transition: all .15s;
+}
+.billio-mobile-menu__chevron { color: #9ca3af; transition: transform .15s; }
+.billio-mobile-menu__link:hover { background: rgba(56, 182, 255, .08); color: var(--billio-primary); }
+.billio-mobile-menu__link:hover .billio-mobile-menu__chevron { color: var(--billio-primary); transform: translateX(2px); }
+.billio-mobile-menu__link--active { background: rgba(56, 182, 255, .1); color: var(--billio-primary); font-weight: 700; }
+.billio-mobile-menu__link--active .billio-mobile-menu__chevron { color: var(--billio-primary); }
+.billio-mobile-menu__footer { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; padding-top: 14px; border-top: 1px solid #f0f0f0; }
+.billio-mobile-menu__cta-btn {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 12px 20px; font-size: 14px; font-weight: 700; color: #fff;
+  background: linear-gradient(135deg, var(--billio-primary), var(--billio-primary-dark));
+  border-radius: 12px; text-decoration: none; box-shadow: 0 4px 14px rgba(56, 182, 255, .35); text-align: center;
+}
+
+@media (max-width: 1024px) {
+  .billio-navbar { height: 56px; max-height: 56px; }
+  .billio-navbar--open { height: auto !important; max-height: none !important; }
+  .billio-navbar__inner { padding: 0 16px; height: 56px; max-height: 56px; }
+  .billio-navbar__logo img { height: 32px; }
+  .billio-navbar__nav,
+  .billio-navbar__actions .billio-lang,
+  .billio-navbar__actions .billio-navbar__cta { display: none !important; }
+  .billio-hamburger { display: flex !important; }
+}
+
+/* ---------- Loading overlay (ported from vue-loading) ---------- */
+.vl-overlay { bottom: 0; left: 0; position: absolute; right: 0; top: 0; align-items: center; display: none; justify-content: center; overflow: hidden; z-index: 9999; }
+.vl-overlay.vl-active { display: flex; }
+.vl-overlay.vl-full-page { z-index: 9999; position: fixed; }
+.vl-overlay .vl-background { bottom: 0; left: 0; position: absolute; right: 0; top: 0; background: #fff; opacity: .5; }
+.vl-overlay .vl-icon, .vl-parent { position: relative; }
+
+/* ---------- Prose (description content) — replaces @tailwindcss/typography ---------- */
+.prose { color: #334155; line-height: 1.75; }
+.prose p { margin: .85em 0; }
+.prose strong { color: #0f172a; font-weight: 700; }
+.prose hr { margin: 1.4em 0; border: 0; border-top: 1px solid #e2e8f0; }
+.prose ul { margin: .85em 0; padding-left: 1.4em; list-style: disc; }
+.prose ul li { margin: .35em 0; }
+.prose em { color: #95a5a6; }
+
+/* ---------- Quantity stepper ---------- */
+.qty-stepper { display: inline-flex; align-items: center; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; background: #fff; }
+.qty-stepper button {
+  width: 38px; height: 38px; border: none; background: #fff; color: #0284c7;
+  font-size: 18px; font-weight: 700; cursor: pointer; transition: all .15s; display: flex; align-items: center; justify-content: center;
+}
+.qty-stepper button:hover:not(:disabled) { background: rgba(56, 182, 255, .1); }
+.qty-stepper button:disabled { color: #cbd5e1; cursor: not-allowed; }
+.qty-stepper .qty-value { min-width: 42px; text-align: center; font-weight: 800; color: #1e293b; font-size: 15px; }
+
+/* ---------- Mobile sticky buy bar ---------- */
+.mobile-buy-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 950;
+  background: #fff; border-top: 1px solid #e2e8f0;
+  box-shadow: 0 -8px 24px #00000010;
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+  display: none;
+}
+@media (max-width: 1023px) { .mobile-buy-bar.is-visible { display: flex; align-items: center; gap: 12px; } }
+
+/* ---------- Modal ---------- */
+.bx-modal-backdrop {
+  position: fixed; inset: 0; z-index: 1000; background: rgba(15, 23, 42, .55);
+  backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center; padding: 16px;
+}
+.bx-modal-backdrop.is-open { display: flex; }
+.bx-modal {
+  background: #fff; border-radius: 20px; max-width: 540px; width: 100%;
+  max-height: 88vh; overflow-y: auto; box-shadow: 0 24px 64px #00000033;
+  animation: modalIn .22s cubic-bezier(.16, 1, .3, 1) both;
+}
+@keyframes modalIn { from { opacity: 0; transform: translateY(16px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+
+/* ---------- Toast ---------- */
+.bx-toast {
+  position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%);
+  z-index: 1100; background: #1e293b; color: #fff; padding: 12px 18px;
+  border-radius: 12px; font-size: 13px; font-weight: 600; box-shadow: 0 12px 32px #00000033;
+  opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s;
+}
+.bx-toast.is-visible { opacity: 1; transform: translateX(-50%) translateY(-4px); }
+
+/* ---------- Utility: hide scrollbar (slider rail) ---------- */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* ---------- QR placeholder grid ---------- */
+.qr-grid { display: grid; grid-template-columns: repeat(21, 1fr); gap: 1px; background: #fff; padding: 8px; border-radius: 8px; border: 1px solid #e2e8f0; }
+.qr-grid .qr-cell { width: 100%; aspect-ratio: 1 / 1; background: transparent; }
+.qr-grid .qr-cell.on { background: #0f172a; }
+
+/* ---------- Focus ring for accessibility ---------- */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--billio-primary); outline-offset: 2px; border-radius: 6px;
+}
