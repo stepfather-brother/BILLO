@@ -1,0 +1,48 @@
+{
+  "id": 54,
+  "slug": "r-project-koplo-2027",
+  "event_name": "R PROJECT KOPLO 2027",
+  "event_alias": "R PROJECT KOPLO 2027",
+  "event_organization": "R Project",
+  "type": "ticket",
+  "category_label": "Festival Musik",
+  "event_venue": "Lap. Niti Mandala Renon, Denpasar",
+  "city": "Denpasar, Bali",
+  "event_date": "2027-05-29",
+  "event_date_display": "29 Mei 2027",
+  "event_day": "Sabtu",
+  "open_gate": "14:00 WITA",
+  "start_time": "14:00",
+  "registration_start": "2026-12-10",
+  "registration_end": "2027-05-29",
+  "registration_fee": "Rp 75.000 - Rp 750.000",
+  "image": "assets/images/r-project-koplo-2027-cover.webp",
+  "platform_charge": 5000,
+  "trx_prefix": "KPLO",
+  "total_categories": 9,
+  "description_short": "R Project Koplo 2027 feat. Denny Caknan — 29 Mei 2027 di Lap. Niti Mandala Renon, Denpasar.",
+  "rules_regulations": [
+    "Setiap tiket berlaku untuk 1 (satu) orang sesuai kategori tiket yang dipilih.",
+    "Penukaran wristband / gelang festival wajib menunjukkan QR Code tiket resmi dan ID asli (KTP/Passport/SIM).",
+    "Pengunjung dilarang membawa senjata tajam, kembang api, flare, narkoba/zat terlarang, botol kaca, dan kamera profesional tanpa izin peliputan resmi.",
+    "Pihak penyelenggara berhak menolak masuk pengunjung yang melanggar tata tertib atau berada di bawah pengaruh alkohol berlebih/narkotika.",
+    "Tiket yang sudah dibeli tidak dapat dibatalkan, ditukar ke kategori lebih rendah, atau direfund."
+  ],
+  "faq": [
+    { "q": "Kapan dan di mana R Project Koplo 2027 diselenggarakan?", "a": "Acara diselenggarakan pada hari Sabtu, 29 Mei 2027 di Lapangan Niti Mandala Renon, Denpasar, Bali." },
+    { "q": "Bagaimana cara mendapatkan tiket masuk?", "a": "Tiket dapat dipesan secara online melalui BILLIO.CO.ID dengan memilih kategori tiket yang diinginkan dan menyelesaikan pembayaran." },
+    { "q": "Kapan e-ticket dikirimkan?", "a": "E-ticket berformat QR Code akan langsung dikirimkan ke Email terdaftar Anda segera setelah pembayaran berhasil dikonfirmasi." },
+    { "q": "Apakah tiket bisa dipindahtangankan?", "a": "Kepemilikan tiket terikat dengan data pengunjung yang didaftarkan. Harap pastikan data pengunjung diisi secara benar saat pemesanan." }
+  ],
+  "categories": [
+    { "id": 116, "order": 1, "name": "EARLY BIRD — FESTIVAL (REGULER)", "slug": "r-project-koplo-2027-early-bird-festival", "price": 75000, "badge": "Early Bird", "availability": "available", "remaining": 300, "max_quota": 500 },
+    { "id": 117, "order": 2, "name": "EARLY BIRD — PREMIUM (VIP)", "slug": "r-project-koplo-2027-early-bird-premium-vip", "price": 125000, "badge": "VIP Access", "availability": "soldout", "remaining": 0, "max_quota": 100 },
+    { "id": 118, "order": 3, "name": "PRESALE 1 — FESTIVAL (REGULER)", "slug": "r-project-koplo-2027-presale-1-festival", "price": 0, "badge": "Presale Pass", "availability": "comingsoon", "remaining": 1000, "max_quota": 1000 },
+    { "id": 119, "order": 4, "name": "PRESALE 1 — PREMIUM (VIP)", "slug": "r-project-koplo-2027-presale-1-premium-vip", "price": 0, "badge": "VIP Access", "availability": "comingsoon", "remaining": 500, "max_quota": 500 },
+    { "id": 120, "order": 5, "name": "VVIP", "slug": "r-project-koplo-2027-vvip", "price": 0, "badge": "Ultra VVIP", "availability": "comingsoon", "remaining": 100, "max_quota": 100 },
+    { "id": 121, "order": 6, "name": "PRESALE 2 — FESTIVAL (REGULER)", "slug": "r-project-koplo-2027-presale-2-festival", "price": 0, "badge": "Presale Pass", "availability": "comingsoon", "remaining": 1000, "max_quota": 1000 },
+    { "id": 122, "order": 7, "name": "PRESALE 2 — PREMIUM (VIP)", "slug": "r-project-koplo-2027-presale-2-premium-vip", "price": 0, "badge": "VIP Access", "availability": "comingsoon", "remaining": 500, "max_quota": 500 },
+    { "id": 123, "order": 8, "name": "OTS — FESTIVAL (REGULER)", "slug": "r-project-koplo-2027-ots-festival", "price": 0, "badge": "Festival Pass", "availability": "comingsoon", "remaining": 500, "max_quota": 500 },
+    { "id": 124, "order": 9, "name": "OTS — PREMIUM (VIP)", "slug": "r-project-koplo-2027-ots-premium-vip", "price": 0, "badge": "VIP Access", "availability": "comingsoon", "remaining": 200, "max_quota": 200 }
+  ]
+}
