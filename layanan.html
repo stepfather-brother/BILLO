@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Billio">
+  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+  <title>Layanan - billio.co.id</title>
+  <meta name="description" content="Layanan platform pendaftaran & manajemen acara Billio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { primary: '#38b6ff', primaryDark: '#0284c7', surfaceAlt: '#f8fafc', textDark: '#1e293b', textMuted: '#64748b', borderLight: '#e2e8f0' },
+        fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+        boxShadow: { '2xs': '0 1px 2px 0 rgb(0 0 0 / 0.05)', 'xs': '0 2px 4px 0 rgb(0 0 0 / 0.06)' }
+      } }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-surfaceAlt font-sans text-textDark">
+
+  <header class="billio-navbar" id="navbar">
+    <div class="billio-navbar__inner">
+      <a class="billio-navbar__logo" href="index.html" aria-label="Billio"><img src="assets/images/logo2.png" alt="Billio"></a>
+      <nav class="billio-navbar__nav">
+        <a class="billio-navbar__link " href="index.html">Beranda</a>
+        <a class="billio-navbar__link billio-navbar__link--active" href="layanan.html">Layanan</a>
+        <a class="billio-navbar__link " href="events.html">Kalender Event</a>
+        <a class="billio-navbar__link " href="galeri.html">Galeri</a>
+        <a class="billio-navbar__link " href="tentang-kami.html">Tentang Kami</a>
+      </nav>
+      <div class="billio-navbar__actions">
+        <div class="billio-lang">
+          <button class="billio-lang__btn" aria-expanded="false"><span>🇮🇩</span><span style="text-transform:uppercase;font-weight:700;">id</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></button>
+          <div class="billio-lang__dropdown" style="display:none;">
+            <button class="billio-lang__option billio-lang__option--active" type="button">🇮🇩 Indonesia</button>
+            <button class="billio-lang__option" type="button">🇬🇧 English</button>
+          </div>
+        </div>
+        <a class="billio-navbar__cta " href="check-registration.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"></path><rect x="9" y="3" width="6" height="4" rx="1"></rect><path d="M9 12l2 2 4-4"></path></svg> Cek Registrasi</a>
+        <button class="billio-hamburger" aria-label="Menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button>
+      </div>
+    </div>
+    <div class="billio-mobile-menu">
+      <div class="billio-mobile-menu__links">
+        <a class="billio-mobile-menu__link " href="index.html">Beranda <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link billio-mobile-menu__link--active" href="layanan.html">Layanan <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link " href="events.html">Kalender Event <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link " href="galeri.html">Galeri <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link " href="tentang-kami.html">Tentang Kami <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link " href="check-registration.html">Cek Registrasi <span class="billio-mobile-menu__chevron">›</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="min-h-screen bg-slate-50 font-sans text-slate-800 pt-[68px] sm:pt-[76px] pb-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
+      <div class="flex items-center gap-1.5 sm:gap-2 text-xs sm:text-sm text-slate-500 mb-5 flex-wrap">
+        <a href="index.html" class="hover:text-[#0284c7] transition-colors font-medium">Home</a>
+        <span class="text-slate-300">/</span>
+        <span class="text-slate-900 font-semibold">Layanan</span>
+      </div>
+      <div class="flex items-start gap-4 mb-8">
+        <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-[#38b6ff] to-[#0284c7] text-white flex items-center justify-center shrink-0 shadow-md"><i class="fa-solid fa-layer-group text-xl sm:text-2xl"></i></div>
+        <div>
+          <h1 class="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight text-slate-900">Layanan</h1>
+          <p class="text-sm sm:text-base text-slate-500 mt-1 max-w-2xl">Platform terpadu untuk pendaftaran, penjualan tiket, dan manajemen peserta acara apa pun — dari festival musik hingga lomba olahraga.</p>
+        </div>
+      </div>
+      <!-- Services grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-12">
+        <div class="bg-white rounded-2xl border border-slate-200/80 shadow-xs p-5 sm:p-6 hover:shadow-md hover:border-[#38b6ff]/40 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#38b6ff] to-[#0284c7] text-white flex items-center justify-center mb-4 shadow-md"><i class="fa-solid fa-ticket text-lg"></i></div>
+          <h3 class="text-base font-black text-slate-900 tracking-tight mb-1.5">Ticketing Event</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Sistem penjualan tiket online multi-kategori dengan Early Bird, Presale, dan OTS. Kuota terbatas, biaya platform transparan, dan e-ticket QR otomatis langsung terkirim ke email peserta setelah pembayaran terkonfirmasi.</p>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200/80 shadow-xs p-5 sm:p-6 hover:shadow-md hover:border-[#38b6ff]/40 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-400 to-teal-600 text-white flex items-center justify-center mb-4 shadow-md"><i class="fa-solid fa-medal text-lg"></i></div>
+          <h3 class="text-base font-black text-slate-900 tracking-tight mb-1.5">Registrasi Lomba & Sports</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Pendaftaran lomba lari, maraton, sepeda, dan event olahraga dengan nomor bib otomatis, kategori jarak, tim/individu, serta ekspor data peserta untuk panitia dalam format CSV atau Excel.</p>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200/80 shadow-xs p-5 sm:p-6 hover:shadow-md hover:border-[#38b6ff]/40 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-violet-400 to-indigo-600 text-white flex items-center justify-center mb-4 shadow-md"><i class="fa-solid fa-chalkboard-user text-lg"></i></div>
+          <h3 class="text-base font-black text-slate-900 tracking-tight mb-1.5">Seminar & Workshop</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Manajemen kursi, kelas, dan sesi untuk seminar, workshop, dan webinar. Mendukung check-in peserta, sertifikat digital, dan reminder email sebelum acara dimulai.</p>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200/80 shadow-xs p-5 sm:p-6 hover:shadow-md hover:border-[#38b6ff]/40 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-400 to-orange-500 text-white flex items-center justify-center mb-4 shadow-md"><i class="fa-solid fa-qrcode text-lg"></i></div>
+          <h3 class="text-base font-black text-slate-900 tracking-tight mb-1.5">Sistem QR Check-in</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Verifikasi kehadiran cepat di lokasi menggunakan QR Code e-ticket. Penukaran wristband/gelang tercatat real-time, mengurangi antrean dan mencegah penyalahgunaan tiket.</p>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200/80 shadow-xs p-5 sm:p-6 hover:shadow-md hover:border-[#38b6ff]/40 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-rose-400 to-pink-600 text-white flex items-center justify-center mb-4 shadow-md"><i class="fa-solid fa-chart-line text-lg"></i></div>
+          <h3 class="text-base font-black text-slate-900 tracking-tight mb-1.5">Laporan Real-time</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Dashboard penjualan, pendapatan, dan demografi peserta yang terupdate langsung. Pantau kuota tiap kategori, transaksi berhasil/gagal, hingga tren pendaftaran harian.</p>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200/80 shadow-xs p-5 sm:p-6 hover:shadow-md hover:border-[#38b6ff]/40 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-sky-400 to-blue-600 text-white flex items-center justify-center mb-4 shadow-md"><i class="fa-solid fa-display text-lg"></i></div>
+          <h3 class="text-base font-black text-slate-900 tracking-tight mb-1.5">Landing Page Event</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Halaman acara siap pakai dengan cover, deskripsi, galeri, FAQ, dan integrasi pembayaran. Tampilan responsif untuk mobile dan desktop, dioptimasi untuk berbagi di media sosial.</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-3xl border border-slate-200/80 shadow-xs p-6 sm:p-8 mb-8">
+        <h2 class="text-lg sm:text-xl font-black text-slate-900 tracking-tight mb-1">Cara Kerja</h2>
+        <p class="text-sm text-slate-500 mb-6">Tiga langkah singkat dari pembuatan acara hingga check-in peserta di lokasi.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="relative pl-12">
+            <div class="absolute left-0 top-0 w-9 h-9 rounded-xl bg-[#38b6ff]/10 text-[#0284c7] flex items-center justify-center font-black text-sm">01</div>
+            <h3 class="text-sm font-bold text-slate-900 mb-1">Buat Event</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Daftarkan acara Anda, unggah cover, atur kategori tiket, kuota, dan harga dalam beberapa menit.</p>
+          </div>
+          <div class="relative pl-12">
+            <div class="absolute left-0 top-0 w-9 h-9 rounded-xl bg-[#38b6ff]/10 text-[#0284c7] flex items-center justify-center font-black text-sm">02</div>
+            <h3 class="text-sm font-bold text-slate-900 mb-1">Bagikan & Jual</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">Sebarkan landing page event. Peserta memilih tiket dan membayar via QRIS, VA, atau kartu kredit.</p>
+          </div>
+          <div class="relative pl-12">
+            <div class="absolute left-0 top-0 w-9 h-9 rounded-xl bg-[#38b6ff]/10 text-[#0284c7] flex items-center justify-center font-black text-sm">03</div>
+            <h3 class="text-sm font-bold text-slate-900 mb-1">Terima Peserta</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">E-ticket QR otomatis terkirim. Check-in peserta di lokasi cukup dengan scan QR Code.</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-gradient-to-r from-[#38b6ff] to-[#0284c7] rounded-3xl p-6 sm:p-8 text-white flex flex-col sm:flex-row items-center justify-between gap-5 shadow-md">
+        <div>
+          <h2 class="text-lg sm:text-xl font-black">Siap mengelola acara Anda?</h2>
+          <p class="text-sm text-white/90 mt-1">Lihat contoh halaman acara lengkap dengan sistem tiket yang berfungsi penuh.</p>
+        </div>
+        <a href="index.html" class="px-5 py-3 bg-white text-[#0284c7] font-bold rounded-xl text-sm shadow-md hover:shadow-lg transition-all whitespace-nowrap flex items-center gap-2"><i class="fa-solid fa-ticket"></i> Lihat Contoh Event</a>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="bg-white border-t border-borderLight/80 py-10 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-borderLight/60">
+        <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+          <img src="assets/images/logo2.png" alt="Billio Logo" class="h-8 w-auto">
+          <span class="hidden sm:inline-block w-px h-4 bg-gray-300"></span>
+          <p class="text-xs text-textMuted max-w-sm"> Event Registration &amp; Management Platform </p>
+        </div>
+        <nav class="flex flex-wrap justify-center items-center gap-5 sm:gap-7 text-sm font-medium text-textDark">
+          <a class="hover:text-primary transition-colors" href="index.html">Beranda</a>
+          <a class="hover:text-primary transition-colors" href="layanan.html">Layanan</a>
+          <a class="hover:text-primary transition-colors" href="events.html">Kalender Event</a>
+          <a class="hover:text-primary transition-colors" href="galeri.html">Galeri</a>
+          <a class="hover:text-primary transition-colors" href="tentang-kami.html">Tentang Kami</a>
+          <a class="hover:text-primary transition-colors" href="check-registration.html">Cek Registrasi</a>
+        </nav>
+        <div class="flex items-center space-x-3">
+          <a href="https://www.instagram.com/billio.co.id/" target="_blank" rel="noopener" class="w-9 h-9 flex items-center justify-center rounded-full bg-surfaceAlt border border-borderLight text-textMuted hover:text-primary hover:border-primary transition-colors" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://api.whatsapp.com/send?phone=6281237728998" target="_blank" rel="noopener" class="w-9 h-9 flex items-center justify-center rounded-full bg-surfaceAlt border border-borderLight text-textMuted hover:text-primary hover:border-primary transition-colors" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-textMuted gap-3">
+        <p data-year>&#169; 2026 Billio (Aplikasi Wirausaha Nusantara). All rights reserved.</p>
+        <div class="flex items-center space-x-5"><span>Professional Experience · Efficient Cost · Seamless Registration</span></div>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/event-data.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>

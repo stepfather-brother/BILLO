@@ -1,0 +1,12 @@
+PANDUAN SINGKAT UPLOAD BILLIO KE GITHUB (HP ANDROID)
+
+1. Unduh dan ekstrak ZIP ini di HP.
+2. Buka github.com lalu buat repository Private bernama BILLIO.
+3. Masuk repository > Add file > Upload files.
+4. Upload ISI folder proyek ini, bukan folder pembungkus ZIP. Pastikan index.html ada di root repository.
+5. Commit changes.
+6. Import repository tersebut dari Vercel.
+7. Jalankan database/schema.sql di Supabase SQL Editor.
+8. Ikuti README.md untuk Environment Variables dan Midtrans Sandbox.
+
+JANGAN upload file .env berisi secret. ZIP ini hanya menyediakan .env.example yang berisi placeholder.

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Billio">
+  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+  <title>Kalender Event - billio.co.id</title>
+  <meta name="description" content="Jelajahi acara musik, olahraga, dan seminar di Billio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { primary: '#38b6ff', primaryDark: '#0284c7', surfaceAlt: '#f8fafc', textDark: '#1e293b', textMuted: '#64748b', borderLight: '#e2e8f0' },
+        fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+        boxShadow: { '2xs': '0 1px 2px 0 rgb(0 0 0 / 0.05)', 'xs': '0 2px 4px 0 rgb(0 0 0 / 0.06)' }
+      } }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-surfaceAlt font-sans text-textDark">
+
+  <header class="billio-navbar" id="navbar">
+    <div class="billio-navbar__inner">
+      <a class="billio-navbar__logo" href="index.html" aria-label="Billio"><img src="assets/images/logo2.png" alt="Billio"></a>
+      <nav class="billio-navbar__nav">
+        <a class="billio-navbar__link " href="index.html">Beranda</a>
+        <a class="billio-navbar__link " href="layanan.html">Layanan</a>
+        <a class="billio-navbar__link billio-navbar__link--active" href="events.html">Kalender Event</a>
+        <a class="billio-navbar__link " href="galeri.html">Galeri</a>
+        <a class="billio-navbar__link " href="tentang-kami.html">Tentang Kami</a>
+      </nav>
+      <div class="billio-navbar__actions">
+        <div class="billio-lang">
+          <button class="billio-lang__btn" aria-expanded="false"><span>🇮🇩</span><span style="text-transform:uppercase;font-weight:700;">id</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></button>
+          <div class="billio-lang__dropdown" style="display:none;">
+            <button class="billio-lang__option billio-lang__option--active" type="button">🇮🇩 Indonesia</button>
+            <button class="billio-lang__option" type="button">🇬🇧 English</button>
+          </div>
+        </div>
+        <a class="billio-navbar__cta " href="check-registration.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"></path><rect x="9" y="3" width="6" height="4" rx="1"></rect><path d="M9 12l2 2 4-4"></path></svg> Cek Registrasi</a>
+        <button class="billio-hamburger" aria-label="Menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button>
+      </div>
+    </div>
+    <div class="billio-mobile-menu">
+      <div class="billio-mobile-menu__links">
+        <a class="billio-mobile-menu__link " href="index.html">Beranda <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link " href="layanan.html">Layanan <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link billio-mobile-menu__link--active" href="events.html">Kalender Event <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link " href="galeri.html">Galeri <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link " href="tentang-kami.html">Tentang Kami <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link " href="check-registration.html">Cek Registrasi <span class="billio-mobile-menu__chevron">›</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="min-h-screen bg-slate-50 font-sans text-slate-800 pt-[68px] sm:pt-[76px] pb-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
+      <div class="flex items-center gap-1.5 sm:gap-2 text-xs sm:text-sm text-slate-500 mb-5 flex-wrap">
+        <a href="index.html" class="hover:text-[#0284c7] transition-colors font-medium">Home</a>
+        <span class="text-slate-300">/</span>
+        <span class="text-slate-900 font-semibold">Kalender Event</span>
+      </div>
+      <div class="flex items-start gap-4 mb-8">
+        <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-[#38b6ff] to-[#0284c7] text-white flex items-center justify-center shrink-0 shadow-md"><i class="fa-solid fa-calendar-days text-xl sm:text-2xl"></i></div>
+        <div>
+          <h1 class="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight text-slate-900">Kalender Event</h1>
+          <p class="text-sm sm:text-base text-slate-500 mt-1 max-w-2xl">Jelajahi rangkaian acara musik, olahraga, dan seminar yang dikelola melalui platform Billio.</p>
+        </div>
+      </div>
+      <!-- Filters -->
+      <div class="flex flex-wrap gap-2 mb-6">
+        <button class="filter-chip is-active px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all" data-filter="all">Semua</button>
+        <button class="filter-chip px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all" data-filter="musik">Musik</button>
+        <button class="filter-chip px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all" data-filter="olahraga">Olahraga</button>
+        <button class="filter-chip px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all" data-filter="seminar">Seminar</button>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+<a href="index.html" data-cat="musik" class="event-card group bg-white rounded-2xl border border-slate-200/80 shadow-xs hover:shadow-md hover:border-[#38b6ff]/60 transition-all overflow-hidden flex flex-col">
+  <div class="relative aspect-[16/10] overflow-hidden"><span class="absolute top-3 left-3 z-10 bg-white/95 text-[#0284c7] text-[10px] font-extrabold uppercase tracking-wider px-2 py-1 rounded-full shadow-sm">Featured</span><img src="assets/images/r-project-koplo-2027-cover.webp" alt="R PROJECT KOPLO 2027" class="absolute inset-0 w-full h-full object-cover"><span class="absolute top-3 right-3 z-10 bg-[#38b6ff]/15 text-[#0284c7] text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded-full border border-[#38b6ff]/30 backdrop-blur-sm">Festival Musik</span></div>
+  <div class="p-4 sm:p-5 flex flex-col flex-1">
+    <h3 class="text-base sm:text-lg font-black text-slate-900 tracking-tight group-hover:text-[#0284c7] transition-colors">R PROJECT KOPLO 2027</h3>
+    <div class="mt-2 space-y-1 text-xs text-slate-500">
+      <p class="flex items-center gap-1.5"><i class="fa-solid fa-calendar-day text-[#0284c7] w-3.5"></i> 29 Mei 2027</p>
+      <p class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-rose-500 w-3.5"></i> Lap. Niti Mandala Renon, Denpasar</p>
+    </div>
+    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+      <div><span class="text-[10px] text-slate-400 uppercase tracking-wider">Mulai</span><p class="text-sm font-black text-slate-900">Rp 75.000</p></div>
+      <span class="text-xs font-bold text-[#0284c7] group-hover:translate-x-0.5 transition-transform flex items-center gap-1">Lihat Detail <i class="fa-solid fa-arrow-right"></i></span>
+    </div>
+  </div>
+</a>
+<a href="index.html" data-cat="musik" class="event-card group bg-white rounded-2xl border border-slate-200/80 shadow-xs hover:shadow-md hover:border-[#38b6ff]/60 transition-all overflow-hidden flex flex-col">
+  <div class="relative aspect-[16/10] overflow-hidden"><div class="absolute inset-0 bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center text-white/90"><i class="fa-solid fa-music text-5xl"></i></div><span class="absolute top-3 right-3 z-10 bg-[#38b6ff]/15 text-[#0284c7] text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded-full border border-[#38b6ff]/30 backdrop-blur-sm">Musik</span></div>
+  <div class="p-4 sm:p-5 flex flex-col flex-1">
+    <h3 class="text-base sm:text-lg font-black text-slate-900 tracking-tight group-hover:text-[#0284c7] transition-colors">Bali Sunset Live Session</h3>
+    <div class="mt-2 space-y-1 text-xs text-slate-500">
+      <p class="flex items-center gap-1.5"><i class="fa-solid fa-calendar-day text-[#0284c7] w-3.5"></i> 12 Jun 2027</p>
+      <p class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-rose-500 w-3.5"></i> Pantai Kuta, Bali</p>
+    </div>
+    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+      <div><span class="text-[10px] text-slate-400 uppercase tracking-wider">Mulai</span><p class="text-sm font-black text-slate-900">Rp 50.000</p></div>
+      <span class="text-xs font-bold text-[#0284c7] group-hover:translate-x-0.5 transition-transform flex items-center gap-1">Lihat Detail <i class="fa-solid fa-arrow-right"></i></span>
+    </div>
+  </div>
+</a>
+<a href="index.html" data-cat="olahraga" class="event-card group bg-white rounded-2xl border border-slate-200/80 shadow-xs hover:shadow-md hover:border-[#38b6ff]/60 transition-all overflow-hidden flex flex-col">
+  <div class="relative aspect-[16/10] overflow-hidden"><div class="absolute inset-0 bg-gradient-to-br from-emerald-400 to-teal-600 flex items-center justify-center text-white/90"><i class="fa-solid fa-person-running text-5xl"></i></div><span class="absolute top-3 right-3 z-10 bg-[#38b6ff]/15 text-[#0284c7] text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded-full border border-[#38b6ff]/30 backdrop-blur-sm">Olahraga</span></div>
+  <div class="p-4 sm:p-5 flex flex-col flex-1">
+    <h3 class="text-base sm:text-lg font-black text-slate-900 tracking-tight group-hover:text-[#0284c7] transition-colors">Bali Marathon Festival 2027</h3>
+    <div class="mt-2 space-y-1 text-xs text-slate-500">
+      <p class="flex items-center gap-1.5"><i class="fa-solid fa-calendar-day text-[#0284c7] w-3.5"></i> 19 Jul 2027</p>
+      <p class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-rose-500 w-3.5"></i> Garuda Wisnu Kencana, Bali</p>
+    </div>
+    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+      <div><span class="text-[10px] text-slate-400 uppercase tracking-wider">Mulai</span><p class="text-sm font-black text-slate-900">Rp 150.000</p></div>
+      <span class="text-xs font-bold text-[#0284c7] group-hover:translate-x-0.5 transition-transform flex items-center gap-1">Lihat Detail <i class="fa-solid fa-arrow-right"></i></span>
+    </div>
+  </div>
+</a>
+<a href="index.html" data-cat="musik" class="event-card group bg-white rounded-2xl border border-slate-200/80 shadow-xs hover:shadow-md hover:border-[#38b6ff]/60 transition-all overflow-hidden flex flex-col">
+  <div class="relative aspect-[16/10] overflow-hidden"><div class="absolute inset-0 bg-gradient-to-br from-rose-400 to-pink-600 flex items-center justify-center text-white/90"><i class="fa-solid fa-guitar text-5xl"></i></div><span class="absolute top-3 right-3 z-10 bg-[#38b6ff]/15 text-[#0284c7] text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded-full border border-[#38b6ff]/30 backdrop-blur-sm">Musik</span></div>
+  <div class="p-4 sm:p-5 flex flex-col flex-1">
+    <h3 class="text-base sm:text-lg font-black text-slate-900 tracking-tight group-hover:text-[#0284c7] transition-colors">Dangdut Palace Nusantara</h3>
+    <div class="mt-2 space-y-1 text-xs text-slate-500">
+      <p class="flex items-center gap-1.5"><i class="fa-solid fa-calendar-day text-[#0284c7] w-3.5"></i> 02 Aug 2027</p>
+      <p class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-rose-500 w-3.5"></i> JEC, Surabaya</p>
+    </div>
+    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+      <div><span class="text-[10px] text-slate-400 uppercase tracking-wider">Mulai</span><p class="text-sm font-black text-slate-900">Rp 100.000</p></div>
+      <span class="text-xs font-bold text-[#0284c7] group-hover:translate-x-0.5 transition-transform flex items-center gap-1">Lihat Detail <i class="fa-solid fa-arrow-right"></i></span>
+    </div>
+  </div>
+</a>
+<a href="index.html" data-cat="seminar" class="event-card group bg-white rounded-2xl border border-slate-200/80 shadow-xs hover:shadow-md hover:border-[#38b6ff]/60 transition-all overflow-hidden flex flex-col">
+  <div class="relative aspect-[16/10] overflow-hidden"><div class="absolute inset-0 bg-gradient-to-br from-sky-400 to-blue-600 flex items-center justify-center text-white/90"><i class="fa-solid fa-chalkboard-user text-5xl"></i></div><span class="absolute top-3 right-3 z-10 bg-[#38b6ff]/15 text-[#0284c7] text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded-full border border-[#38b6ff]/30 backdrop-blur-sm">Seminar</span></div>
+  <div class="p-4 sm:p-5 flex flex-col flex-1">
+    <h3 class="text-base sm:text-lg font-black text-slate-900 tracking-tight group-hover:text-[#0284c7] transition-colors">UMKM Digital Summit Bali</h3>
+    <div class="mt-2 space-y-1 text-xs text-slate-500">
+      <p class="flex items-center gap-1.5"><i class="fa-solid fa-calendar-day text-[#0284c7] w-3.5"></i> 25 Aug 2027</p>
+      <p class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-rose-500 w-3.5"></i> Inaya Putri Bali, Nusa Dua</p>
+    </div>
+    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+      <div><span class="text-[10px] text-slate-400 uppercase tracking-wider">Mulai</span><p class="text-sm font-black text-slate-900">Gratis</p></div>
+      <span class="text-xs font-bold text-[#0284c7] group-hover:translate-x-0.5 transition-transform flex items-center gap-1">Lihat Detail <i class="fa-solid fa-arrow-right"></i></span>
+    </div>
+  </div>
+</a>
+<a href="index.html" data-cat="olahraga" class="event-card group bg-white rounded-2xl border border-slate-200/80 shadow-xs hover:shadow-md hover:border-[#38b6ff]/60 transition-all overflow-hidden flex flex-col">
+  <div class="relative aspect-[16/10] overflow-hidden"><div class="absolute inset-0 bg-gradient-to-br from-cyan-400 to-sky-600 flex items-center justify-center text-white/90"><i class="fa-solid fa-person-running text-5xl"></i></div><span class="absolute top-3 right-3 z-10 bg-[#38b6ff]/15 text-[#0284c7] text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded-full border border-[#38b6ff]/30 backdrop-blur-sm">Olahraga</span></div>
+  <div class="p-4 sm:p-5 flex flex-col flex-1">
+    <h3 class="text-base sm:text-lg font-black text-slate-900 tracking-tight group-hover:text-[#0284c7] transition-colors">Renon Fun Run Carnival</h3>
+    <div class="mt-2 space-y-1 text-xs text-slate-500">
+      <p class="flex items-center gap-1.5"><i class="fa-solid fa-calendar-day text-[#0284c7] w-3.5"></i> 10 Sep 2027</p>
+      <p class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-rose-500 w-3.5"></i> Lap. Niti Mandala Renon, Denpasar</p>
+    </div>
+    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+      <div><span class="text-[10px] text-slate-400 uppercase tracking-wider">Mulai</span><p class="text-sm font-black text-slate-900">Rp 60.000</p></div>
+      <span class="text-xs font-bold text-[#0284c7] group-hover:translate-x-0.5 transition-transform flex items-center gap-1">Lihat Detail <i class="fa-solid fa-arrow-right"></i></span>
+    </div>
+  </div>
+</a>
+<a href="index.html" data-cat="seminar" class="event-card group bg-white rounded-2xl border border-slate-200/80 shadow-xs hover:shadow-md hover:border-[#38b6ff]/60 transition-all overflow-hidden flex flex-col">
+  <div class="relative aspect-[16/10] overflow-hidden"><div class="absolute inset-0 bg-gradient-to-br from-violet-400 to-indigo-600 flex items-center justify-center text-white/90"><i class="fa-solid fa-video text-5xl"></i></div><span class="absolute top-3 right-3 z-10 bg-[#38b6ff]/15 text-[#0284c7] text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded-full border border-[#38b6ff]/30 backdrop-blur-sm">Seminar</span></div>
+  <div class="p-4 sm:p-5 flex flex-col flex-1">
+    <h3 class="text-base sm:text-lg font-black text-slate-900 tracking-tight group-hover:text-[#0284c7] transition-colors">Kreator Konten Workshop</h3>
+    <div class="mt-2 space-y-1 text-xs text-slate-500">
+      <p class="flex items-center gap-1.5"><i class="fa-solid fa-calendar-day text-[#0284c7] w-3.5"></i> 03 Okt 2027</p>
+      <p class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-rose-500 w-3.5"></i> Hotel Harris, Denpasar</p>
+    </div>
+    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+      <div><span class="text-[10px] text-slate-400 uppercase tracking-wider">Mulai</span><p class="text-sm font-black text-slate-900">Rp 125.000</p></div>
+      <span class="text-xs font-bold text-[#0284c7] group-hover:translate-x-0.5 transition-transform flex items-center gap-1">Lihat Detail <i class="fa-solid fa-arrow-right"></i></span>
+    </div>
+  </div>
+</a>
+<a href="index.html" data-cat="musik" class="event-card group bg-white rounded-2xl border border-slate-200/80 shadow-xs hover:shadow-md hover:border-[#38b6ff]/60 transition-all overflow-hidden flex flex-col">
+  <div class="relative aspect-[16/10] overflow-hidden"><div class="absolute inset-0 bg-gradient-to-br from-lime-400 to-green-600 flex items-center justify-center text-white/90"><i class="fa-solid fa-headphones text-5xl"></i></div><span class="absolute top-3 right-3 z-10 bg-[#38b6ff]/15 text-[#0284c7] text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded-full border border-[#38b6ff]/30 backdrop-blur-sm">Musik</span></div>
+  <div class="p-4 sm:p-5 flex flex-col flex-1">
+    <h3 class="text-base sm:text-lg font-black text-slate-900 tracking-tight group-hover:text-[#0284c7] transition-colors">Elektra Dance Festival</h3>
+    <div class="mt-2 space-y-1 text-xs text-slate-500">
+      <p class="flex items-center gap-1.5"><i class="fa-solid fa-calendar-day text-[#0284c7] w-3.5"></i> 24 Okt 2027</p>
+      <p class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-rose-500 w-3.5"></i> ITDC Nusa Dua, Bali</p>
+    </div>
+    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+      <div><span class="text-[10px] text-slate-400 uppercase tracking-wider">Mulai</span><p class="text-sm font-black text-slate-900">Rp 250.000</p></div>
+      <span class="text-xs font-bold text-[#0284c7] group-hover:translate-x-0.5 transition-transform flex items-center gap-1">Lihat Detail <i class="fa-solid fa-arrow-right"></i></span>
+    </div>
+  </div>
+</a>
+<a href="index.html" data-cat="olahraga" class="event-card group bg-white rounded-2xl border border-slate-200/80 shadow-xs hover:shadow-md hover:border-[#38b6ff]/60 transition-all overflow-hidden flex flex-col">
+  <div class="relative aspect-[16/10] overflow-hidden"><div class="absolute inset-0 bg-gradient-to-br from-orange-400 to-red-500 flex items-center justify-center text-white/90"><i class="fa-solid fa-person-swimming text-5xl"></i></div><span class="absolute top-3 right-3 z-10 bg-[#38b6ff]/15 text-[#0284c7] text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded-full border border-[#38b6ff]/30 backdrop-blur-sm">Olahraga</span></div>
+  <div class="p-4 sm:p-5 flex flex-col flex-1">
+    <h3 class="text-base sm:text-lg font-black text-slate-900 tracking-tight group-hover:text-[#0284c7] transition-colors">Bali International Triathlon</h3>
+    <div class="mt-2 space-y-1 text-xs text-slate-500">
+      <p class="flex items-center gap-1.5"><i class="fa-solid fa-calendar-day text-[#0284c7] w-3.5"></i> 12 Nov 2027</p>
+      <p class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-rose-500 w-3.5"></i> Sanur Beach, Bali</p>
+    </div>
+    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+      <div><span class="text-[10px] text-slate-400 uppercase tracking-wider">Mulai</span><p class="text-sm font-black text-slate-900">Rp 350.000</p></div>
+      <span class="text-xs font-bold text-[#0284c7] group-hover:translate-x-0.5 transition-transform flex items-center gap-1">Lihat Detail <i class="fa-solid fa-arrow-right"></i></span>
+    </div>
+  </div>
+</a>
+      </div>
+      <p class="text-center text-xs text-slate-400 mt-8">Acara selain <strong class="text-slate-600">R Project Koplo 2027</strong> ditampilkan sebagai contoh listing kalender. Setiap kartu mengarah ke halaman detail acara utama.</p>
+    </div>
+
+  </main>
+
+  <footer class="bg-white border-t border-borderLight/80 py-10 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-borderLight/60">
+        <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+          <img src="assets/images/logo2.png" alt="Billio Logo" class="h-8 w-auto">
+          <span class="hidden sm:inline-block w-px h-4 bg-gray-300"></span>
+          <p class="text-xs text-textMuted max-w-sm"> Event Registration &amp; Management Platform </p>
+        </div>
+        <nav class="flex flex-wrap justify-center items-center gap-5 sm:gap-7 text-sm font-medium text-textDark">
+          <a class="hover:text-primary transition-colors" href="index.html">Beranda</a>
+          <a class="hover:text-primary transition-colors" href="layanan.html">Layanan</a>
+          <a class="hover:text-primary transition-colors" href="events.html">Kalender Event</a>
+          <a class="hover:text-primary transition-colors" href="galeri.html">Galeri</a>
+          <a class="hover:text-primary transition-colors" href="tentang-kami.html">Tentang Kami</a>
+          <a class="hover:text-primary transition-colors" href="check-registration.html">Cek Registrasi</a>
+        </nav>
+        <div class="flex items-center space-x-3">
+          <a href="https://www.instagram.com/billio.co.id/" target="_blank" rel="noopener" class="w-9 h-9 flex items-center justify-center rounded-full bg-surfaceAlt border border-borderLight text-textMuted hover:text-primary hover:border-primary transition-colors" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://api.whatsapp.com/send?phone=6281237728998" target="_blank" rel="noopener" class="w-9 h-9 flex items-center justify-center rounded-full bg-surfaceAlt border border-borderLight text-textMuted hover:text-primary hover:border-primary transition-colors" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-textMuted gap-3">
+        <p data-year>&#169; 2026 Billio (Aplikasi Wirausaha Nusantara). All rights reserved.</p>
+        <div class="flex items-center space-x-5"><span>Professional Experience · Efficient Cost · Seamless Registration</span></div>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/event-data.js"></script>
+  <script src="assets/js/main.js"></script>
+<style>
+.filter-chip{border:1px solid #e2e8f0;color:#475569;background:#fff}
+.filter-chip.is-active{background:linear-gradient(135deg,#38b6ff,#0284c7);color:#fff;border-color:transparent}
+.event-card{transition:opacity .25s, transform .25s}
+</style>
+<script>
+(function(){var chips=document.querySelectorAll(".filter-chip");var cards=document.querySelectorAll(".event-card");chips.forEach(function(c){c.addEventListener("click",function(){chips.forEach(function(x){x.classList.remove("is-active")});c.classList.add("is-active");var f=c.dataset.filter;cards.forEach(function(card){var show=(f==="all"||card.dataset.cat===f);card.style.display=show?"":"none";});});});})();
+</script>
+
+</body>
+</html>

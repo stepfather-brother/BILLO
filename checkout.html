@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Billio">
+  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+  <title>Checkout - R PROJECT KOPLO 2027 - billio.co.id</title>
+  <meta name="description" content="Checkout & registrasi tiket R Project Koplo 2027.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { primary: '#38b6ff', primaryDark: '#0284c7', surfaceAlt: '#f8fafc', textDark: '#1e293b', textMuted: '#64748b', borderLight: '#e2e8f0' },
+        fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+        boxShadow: { '2xs': '0 1px 2px 0 rgb(0 0 0 / 0.05)', 'xs': '0 2px 4px 0 rgb(0 0 0 / 0.06)' }
+      } }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-surfaceAlt font-sans text-textDark">
+
+  <!-- NAVBAR -->
+  <header class="billio-navbar" id="navbar">
+    <div class="billio-navbar__inner">
+      <a class="billio-navbar__logo" href="index.html" aria-label="Billio"><img src="assets/images/logo2.png" alt="Billio"></a>
+      <nav class="billio-navbar__nav">
+        <a class="billio-navbar__link" href="index.html">Beranda</a>
+        <a class="billio-navbar__link" href="layanan.html">Layanan</a>
+        <a class="billio-navbar__link" href="events.html">Kalender Event</a>
+        <a class="billio-navbar__link" href="galeri.html">Galeri</a>
+        <a class="billio-navbar__link" href="tentang-kami.html">Tentang Kami</a>
+      </nav>
+      <div class="billio-navbar__actions">
+        <div class="billio-lang">
+          <button class="billio-lang__btn" aria-expanded="false"><span>🇮🇩</span><span style="text-transform:uppercase;font-weight:700;">id</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></button>
+          <div class="billio-lang__dropdown" style="display:none;">
+            <button class="billio-lang__option billio-lang__option--active" type="button">🇮🇩 Indonesia</button>
+            <button class="billio-lang__option" type="button">🇬🇧 English</button>
+          </div>
+        </div>
+        <a class="billio-navbar__cta" href="check-registration.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"></path><rect x="9" y="3" width="6" height="4" rx="1"></rect><path d="M9 12l2 2 4-4"></path></svg> Cek Registrasi</a>
+        <button class="billio-hamburger" aria-label="Menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button>
+      </div>
+    </div>
+    <div class="billio-mobile-menu">
+      <div class="billio-mobile-menu__links">
+        <a class="billio-mobile-menu__link" href="index.html">Beranda <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link" href="layanan.html">Layanan <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link" href="events.html">Kalender Event <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link" href="galeri.html">Galeri <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link" href="tentang-kami.html">Tentang Kami <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link" href="check-registration.html">Cek Registrasi <span class="billio-mobile-menu__chevron">›</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="min-h-screen bg-slate-50 font-sans text-slate-800 pt-[68px] sm:pt-[76px] pb-20 sm:pb-16">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-6">
+
+      <!-- Breadcrumb -->
+      <div class="flex items-center gap-1.5 sm:gap-2 text-xs sm:text-sm text-slate-500 mb-5 flex-wrap">
+        <a href="index.html" class="hover:text-[#0284c7] transition-colors font-medium">Home</a>
+        <span class="text-slate-300">/</span>
+        <a href="index.html" class="hover:text-[#0284c7] transition-colors font-medium truncate max-w-[200px]">R PROJECT KOPLO 2027</a>
+        <span class="text-slate-300">/</span>
+        <span id="breadcrumb-checkout" class="text-slate-900 font-semibold">Checkout</span>
+      </div>
+
+      <h1 class="text-xl sm:text-2xl font-black text-slate-900 tracking-tight mb-5">Checkout &amp; Registrasi Peserta</h1>
+
+      <!-- Empty cart state -->
+      <div id="empty-state" class="hidden bg-white rounded-3xl border border-slate-200/80 shadow-xs p-8 sm:p-12 text-center">
+        <div class="w-16 h-16 mx-auto rounded-full bg-slate-100 flex items-center justify-center mb-4 text-slate-400"><i class="fa-solid fa-cart-shopping text-2xl"></i></div>
+        <h2 class="text-lg font-bold text-slate-900">Keranjang Kosong</h2>
+        <p class="text-sm text-slate-500 mt-1 mb-5">Anda belum memilih tiket. Pilih kategori tiket pada halaman event untuk melanjutkan.</p>
+        <a href="index.html" class="inline-flex items-center gap-2 px-5 py-3 bg-gradient-to-r from-[#38b6ff] to-[#0284c7] text-white font-bold rounded-xl text-sm shadow-md hover:shadow-lg transition-all"><i class="fa-solid fa-ticket"></i> Pilih Tiket</a>
+      </div>
+
+      <div id="form-wrap" class="grid grid-cols-1 lg:grid-cols-[1fr_360px] gap-6 lg:items-start">
+
+        <!-- LEFT: form + payment -->
+        <div class="space-y-5">
+          <form id="checkout-form" class="space-y-5" novalidate>
+            <!-- Participant data -->
+            <section class="bg-white rounded-3xl border border-slate-200/80 shadow-xs p-5 sm:p-6 space-y-4">
+              <div class="flex items-center gap-2">
+                <div class="w-7 h-7 rounded-full bg-[#38b6ff]/10 text-[#0284c7] flex items-center justify-center text-xs font-bold">1</div>
+                <h2 class="text-base font-black text-slate-900 tracking-tight">Data Pemilik Tiket</h2>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="sm:col-span-2">
+                  <label class="block text-xs font-semibold text-slate-600 mb-1.5">Nama Lengkap <span class="text-rose-500">*</span></label>
+                  <input name="fullname" type="text" class="bx-input w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-900 placeholder-slate-400 focus:border-[#38b6ff] focus:ring-2 focus:ring-[#38b6ff]/20 outline-none transition" placeholder="Sesuai KTP / identitas resmi">
+                  <p data-error="fullname" class="text-[11px] text-rose-500 mt-1"></p>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-600 mb-1.5">Email <span class="text-rose-500">*</span></label>
+                  <input name="email" type="email" class="bx-input w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-900 placeholder-slate-400 focus:border-[#38b6ff] focus:ring-2 focus:ring-[#38b6ff]/20 outline-none transition" placeholder="nama@email.com">
+                  <p data-error="email" class="text-[11px] text-rose-500 mt-1"></p>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-600 mb-1.5">Nomor WhatsApp <span class="text-rose-500">*</span></label>
+                  <input name="phone" type="tel" class="bx-input w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-900 placeholder-slate-400 focus:border-[#38b6ff] focus:ring-2 focus:ring-[#38b6ff]/20 outline-none transition" placeholder="0812xxxxxxx">
+                  <p data-error="phone" class="text-[11px] text-rose-500 mt-1"></p>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-600 mb-1.5">Jenis Identitas</label>
+                  <select name="idType" class="bx-input w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-900 bg-white focus:border-[#38b6ff] focus:ring-2 focus:ring-[#38b6ff]/20 outline-none transition">
+                    <option value="ktp">KTP</option>
+                    <option value="sim">SIM</option>
+                    <option value="passport">Passport</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-600 mb-1.5">Nomor Identitas <span class="text-rose-500">*</span></label>
+                  <input name="idNumber" type="text" class="bx-input w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-900 placeholder-slate-400 focus:border-[#38b6ff] focus:ring-2 focus:ring-[#38b6ff]/20 outline-none transition" placeholder="3201xxxxxxxxxxxx">
+                  <p data-error="idNumber" class="text-[11px] text-rose-500 mt-1"></p>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-600 mb-1.5">Jenis Kelamin</label>
+                  <select name="gender" class="bx-input w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-900 bg-white focus:border-[#38b6ff] focus:ring-2 focus:ring-[#38b6ff]/20 outline-none transition">
+                    <option value="">Pilih…</option>
+                    <option value="L">Laki-laki</option>
+                    <option value="P">Perempuan</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-600 mb-1.5">Tanggal Lahir</label>
+                  <input name="birthDate" type="date" class="bx-input w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-900 focus:border-[#38b6ff] focus:ring-2 focus:ring-[#38b6ff]/20 outline-none transition">
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-600 mb-1.5">Kota Domisili</label>
+                  <input name="city" type="text" class="bx-input w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-900 placeholder-slate-400 focus:border-[#38b6ff] focus:ring-2 focus:ring-[#38b6ff]/20 outline-none transition" placeholder="Denpasar">
+                </div>
+                <div class="sm:col-span-2">
+                  <label class="block text-xs font-semibold text-slate-600 mb-1.5">Negara</label>
+                  <select name="country" class="bx-input w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-900 bg-white focus:border-[#38b6ff] focus:ring-2 focus:ring-[#38b6ff]/20 outline-none transition">
+                    <option value="ID" selected>Indonesia</option>
+                    <option value="MY">Malaysia</option>
+                    <option value="SG">Singapura</option>
+                    <option value="TH">Thailand</option>
+                    <option value="PH">Filipina</option>
+                    <option value="VN">Vietnam</option>
+                    <option value="AU">Australia</option>
+                    <option value="JP">Jepang</option>
+                    <option value="KR">Korea Selatan</option>
+                    <option value="CN">Tiongkok</option>
+                    <option value="IN">India</option>
+                    <option value="US">Amerika Serikat</option>
+                    <option value="GB">United Kingdom</option>
+                    <option value="NL">Belanda</option>
+                    <option value="DE">Jerman</option>
+                    <option value="SA">Arab Saudi</option>
+                    <option value="AE">Uni Emirat Arab</option>
+                    <option value="OTHER">Lainnya</option>
+                  </select>
+                </div>
+              </div>
+            </section>
+
+            <!-- Payment method -->
+            <section class="bg-white rounded-3xl border border-slate-200/80 shadow-xs p-5 sm:p-6 space-y-4">
+              <div class="flex items-center gap-2">
+                <div class="w-7 h-7 rounded-full bg-[#38b6ff]/10 text-[#0284c7] flex items-center justify-center text-xs font-bold">2</div>
+                <h2 class="text-base font-black text-slate-900 tracking-tight">Metode Pembayaran</h2>
+              </div>
+              <input type="hidden" name="paymentMethod" id="payment-method-input" value="qris">
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <!-- QRIS -->
+                <button type="button" data-method="qris" class="pay-method text-left p-4 rounded-2xl border border-slate-200 transition-all relative">
+                  <div class="pay-radio absolute top-3 right-3 w-5 h-5 rounded-full border-2 border-[#38b6ff] flex items-center justify-center opacity-0"><div class="w-2.5 h-2.5 rounded-full bg-[#38b6ff]"></div></div>
+                  <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-2"><i class="fa-solid fa-qrcode text-lg"></i></div>
+                  <p class="text-sm font-bold text-slate-900">QRIS</p>
+                  <p class="text-[11px] text-slate-400">Scan dari semua e-wallet &amp; m-banking</p>
+                </button>
+                <!-- VA -->
+                <button type="button" data-method="va" class="pay-method text-left p-4 rounded-2xl border border-slate-200 transition-all relative">
+                  <div class="pay-radio absolute top-3 right-3 w-5 h-5 rounded-full border-2 border-[#38b6ff] flex items-center justify-center opacity-0"><div class="w-2.5 h-2.5 rounded-full bg-[#38b6ff]"></div></div>
+                  <div class="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center mb-2"><i class="fa-solid fa-building-columns text-lg"></i></div>
+                  <p class="text-sm font-bold text-slate-900">Virtual Account</p>
+                  <p class="text-[11px] text-slate-400">BCA · BNI · Mandiri · BRI</p>
+                </button>
+                <!-- CC -->
+                <button type="button" data-method="cc" class="pay-method text-left p-4 rounded-2xl border border-slate-200 transition-all relative">
+                  <div class="pay-radio absolute top-3 right-3 w-5 h-5 rounded-full border-2 border-[#38b6ff] flex items-center justify-center opacity-0"><div class="w-2.5 h-2.5 rounded-full bg-[#38b6ff]"></div></div>
+                  <div class="w-10 h-10 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center mb-2"><i class="fa-solid fa-credit-card text-lg"></i></div>
+                  <p class="text-sm font-bold text-slate-900">Kartu Kredit</p>
+                  <p class="text-[11px] text-slate-400">Visa · Mastercard</p>
+                </button>
+              </div>
+
+              <!-- QRIS preview -->
+              <div id="qris-preview" class="hidden bg-slate-50 rounded-2xl p-4 flex items-center gap-4">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&margin=0&data=BILLIO-QRIS-DEMO" alt="QRIS demo" class="w-28 h-28 rounded-xl border border-slate-200" width="112" height="112">
+                <div class="text-xs text-slate-600 leading-relaxed">
+                  <p class="font-bold text-slate-800 mb-1">Pembayaran via QRIS</p>
+                  <p>Setelah menekan <strong>Bayar Sekarang</strong>, kode QRIS resmi akan ditampilkan untuk Anda scan menggunakan aplikasi e-wallet atau m-banking apa pun.</p>
+                </div>
+              </div>
+
+              <!-- VA fields -->
+              <div id="va-fields" class="hidden">
+                <label class="block text-xs font-semibold text-slate-600 mb-1.5">Pilih Bank</label>
+                <select name="vaBank" class="bx-input w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-900 bg-white focus:border-[#38b6ff] outline-none transition">
+                  <option value="bca">BCA Virtual Account</option>
+                  <option value="bni">BNI Virtual Account</option>
+                  <option value="mandiri">Mandiri Virtual Account</option>
+                  <option value="bri">BRI Virtual Account</option>
+                </select>
+              </div>
+
+              <!-- CC fields -->
+              <div id="cc-fields" style="display:none" class="text-xs text-slate-500">Data kartu dimasukkan langsung pada halaman pembayaran aman Midtrans. Billio tidak meminta atau menyimpan nomor kartu maupun CVV.</div>
+            </section>
+
+            <!-- Terms checkbox -->
+            <label class="flex items-start gap-2.5 text-xs text-slate-600 leading-relaxed px-1">
+              <input name="agree" type="checkbox" class="mt-0.5 w-4 h-4 rounded accent-[#38b6ff]" checked>
+              <span>Saya menyetujui <a href="#" class="text-[#0284c7] font-semibold">Syarat &amp; Ketentuan</a> serta <a href="#" class="text-[#0284c7] font-semibold">Kebijakan Privasi</a> Billio, dan menyatakan data yang dimasukkan adalah benar. Tiket yang sudah dibeli bersifat non-refundable.</span>
+            </label>
+          </form>
+        </div>
+
+        <!-- RIGHT: order recap -->
+        <aside id="order-recap" class="lg:sticky lg:top-[124px]">
+          <div class="bg-white rounded-2xl border border-slate-200/80 shadow-xs overflow-hidden">
+            <div class="px-5 py-3.5 border-b border-slate-100 flex items-center justify-between">
+              <h3 class="text-sm font-bold text-slate-900">Ringkasan Pesanan</h3>
+              <span class="text-[10px] font-extrabold uppercase tracking-wider text-[#0284c7] bg-[#38b6ff]/10 px-2 py-0.5 rounded-full border border-[#38b6ff]/30"> Musik Festival </span>
+            </div>
+            <div class="p-5 space-y-4">
+              <div class="flex gap-3">
+                <img src="assets/images/r-project-koplo-2027-cover.webp" alt="R PROJECT KOPLO 2027" class="w-16 h-14 rounded-xl border border-slate-200 object-cover shrink-0">
+                <div class="min-w-0">
+                  <div class="text-[11px] text-slate-400 uppercase tracking-wider font-semibold">Event</div>
+                  <div id="recap-event-name" class="text-sm font-bold text-slate-900 leading-snug line-clamp-2">R PROJECT KOPLO 2027</div>
+                  <div class="text-[11px] text-slate-400 mt-0.5"><span id="recap-event-date">29 Mei 2027</span> · <span id="recap-event-venue" class="truncate">Lap. Niti Mandala Renon, Denpasar</span></div>
+                </div>
+              </div>
+
+              <div id="recap-items" class="border-t border-slate-100 pt-3 space-y-2.5 text-xs sm:text-sm"></div>
+
+              <div class="border-t border-slate-100 pt-3 space-y-2 text-xs sm:text-sm">
+                <div class="flex justify-between items-center"><span class="text-slate-500">Subtotal Tiket</span><span id="recap-subtotal" class="font-semibold text-slate-900">Rp 0</span></div>
+                <div class="flex justify-between items-center"><span class="text-slate-500">Biaya Platform (<span id="recap-qty">0</span>x)</span><span id="recap-fee" class="font-semibold text-slate-900">Rp 0</span></div>
+                <div class="flex justify-between items-center pt-2 border-t border-slate-100"><span class="text-sm font-bold text-slate-900">Total Pembayaran</span><span id="recap-total" class="text-lg font-black text-emerald-600">Rp 0</span></div>
+              </div>
+            </div>
+            <div class="px-5 pb-5">
+              <button id="pay-btn" type="button" class="w-full py-3.5 bg-gradient-to-r from-[#38b6ff] to-[#0284c7] hover:from-[#0ea5e9] hover:to-[#0369a1] text-white font-bold rounded-xl text-sm sm:text-base transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2 cursor-pointer">
+                <i class="fa-solid fa-lock"></i><span>Bayar Sekarang</span>
+              </button>
+              <p class="text-center text-[11px] text-slate-400 mt-2.5 flex items-center justify-center gap-1">
+                <svg class="w-3.5 h-3.5 text-emerald-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span>Pembayaran aman &amp; terenkripsi</span>
+              </p>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Confirmation (hidden until paid) -->
+      <div id="confirmation" class="hidden mt-2"></div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-white border-t border-borderLight/80 py-10 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-borderLight/60">
+        <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+          <img src="assets/images/logo2.png" alt="Billio Logo" class="h-8 w-auto">
+          <span class="hidden sm:inline-block w-px h-4 bg-gray-300"></span>
+          <p class="text-xs text-textMuted max-w-sm"> Event Registration &amp; Management Platform </p>
+        </div>
+        <nav class="flex flex-wrap justify-center items-center gap-5 sm:gap-7 text-sm font-medium text-textDark">
+          <a class="hover:text-primary transition-colors" href="index.html">Beranda</a>
+          <a class="hover:text-primary transition-colors" href="layanan.html">Layanan</a>
+          <a class="hover:text-primary transition-colors" href="events.html">Kalender Event</a>
+          <a class="hover:text-primary transition-colors" href="galeri.html">Galeri</a>
+          <a class="hover:text-primary transition-colors" href="tentang-kami.html">Tentang Kami</a>
+          <a class="hover:text-primary transition-colors" href="check-registration.html">Cek Registrasi</a>
+        </nav>
+        <div class="flex items-center space-x-3">
+          <a href="https://www.instagram.com/billio.co.id/" target="_blank" rel="noopener" class="w-9 h-9 flex items-center justify-center rounded-full bg-surfaceAlt border border-borderLight text-textMuted hover:text-primary hover:border-primary transition-colors" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://api.whatsapp.com/send?phone=6281237728998" target="_blank" rel="noopener" class="w-9 h-9 flex items-center justify-center rounded-full bg-surfaceAlt border border-borderLight text-textMuted hover:text-primary hover:border-primary transition-colors" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-textMuted gap-3">
+        <p data-year>© 2026 Billio (Aplikasi Wirausaha Nusantara). All rights reserved.</p>
+        <div class="flex items-center space-x-5"><span>Professional Experience · Efficient Cost · Seamless Registration</span></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/event-data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/checkout.js"></script>
+</body>
+</html>

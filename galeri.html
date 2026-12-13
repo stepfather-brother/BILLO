@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Billio">
+  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+  <title>Galeri - billio.co.id</title>
+  <meta name="description" content="Dokumentasi acara yang dikelola melalui Billio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { primary: '#38b6ff', primaryDark: '#0284c7', surfaceAlt: '#f8fafc', textDark: '#1e293b', textMuted: '#64748b', borderLight: '#e2e8f0' },
+        fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+        boxShadow: { '2xs': '0 1px 2px 0 rgb(0 0 0 / 0.05)', 'xs': '0 2px 4px 0 rgb(0 0 0 / 0.06)' }
+      } }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-surfaceAlt font-sans text-textDark">
+
+  <header class="billio-navbar" id="navbar">
+    <div class="billio-navbar__inner">
+      <a class="billio-navbar__logo" href="index.html" aria-label="Billio"><img src="assets/images/logo2.png" alt="Billio"></a>
+      <nav class="billio-navbar__nav">
+        <a class="billio-navbar__link " href="index.html">Beranda</a>
+        <a class="billio-navbar__link " href="layanan.html">Layanan</a>
+        <a class="billio-navbar__link " href="events.html">Kalender Event</a>
+        <a class="billio-navbar__link billio-navbar__link--active" href="galeri.html">Galeri</a>
+        <a class="billio-navbar__link " href="tentang-kami.html">Tentang Kami</a>
+      </nav>
+      <div class="billio-navbar__actions">
+        <div class="billio-lang">
+          <button class="billio-lang__btn" aria-expanded="false"><span>🇮🇩</span><span style="text-transform:uppercase;font-weight:700;">id</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></button>
+          <div class="billio-lang__dropdown" style="display:none;">
+            <button class="billio-lang__option billio-lang__option--active" type="button">🇮🇩 Indonesia</button>
+            <button class="billio-lang__option" type="button">🇬🇧 English</button>
+          </div>
+        </div>
+        <a class="billio-navbar__cta " href="check-registration.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"></path><rect x="9" y="3" width="6" height="4" rx="1"></rect><path d="M9 12l2 2 4-4"></path></svg> Cek Registrasi</a>
+        <button class="billio-hamburger" aria-label="Menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button>
+      </div>
+    </div>
+    <div class="billio-mobile-menu">
+      <div class="billio-mobile-menu__links">
+        <a class="billio-mobile-menu__link " href="index.html">Beranda <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link " href="layanan.html">Layanan <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link " href="events.html">Kalender Event <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link billio-mobile-menu__link--active" href="galeri.html">Galeri <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link " href="tentang-kami.html">Tentang Kami <span class="billio-mobile-menu__chevron">›</span></a>
+        <a class="billio-mobile-menu__link " href="check-registration.html">Cek Registrasi <span class="billio-mobile-menu__chevron">›</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="min-h-screen bg-slate-50 font-sans text-slate-800 pt-[68px] sm:pt-[76px] pb-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
+      <div class="flex items-center gap-1.5 sm:gap-2 text-xs sm:text-sm text-slate-500 mb-5 flex-wrap">
+        <a href="index.html" class="hover:text-[#0284c7] transition-colors font-medium">Home</a>
+        <span class="text-slate-300">/</span>
+        <span class="text-slate-900 font-semibold">Galeri</span>
+      </div>
+      <div class="flex items-start gap-4 mb-8">
+        <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-[#38b6ff] to-[#0284c7] text-white flex items-center justify-center shrink-0 shadow-md"><i class="fa-solid fa-images text-xl sm:text-2xl"></i></div>
+        <div>
+          <h1 class="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight text-slate-900">Galeri</h1>
+          <p class="text-sm sm:text-base text-slate-500 mt-1 max-w-2xl">Dokumentasi momen dari berbagai acara yang diselenggarakan dan dikelola melalui Billio.</p>
+        </div>
+      </div>
+      <div class="flex flex-wrap gap-2 mb-6">
+        <button class="g-filter is-active px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all" data-filter="all">Semua</button>
+        <button class="g-filter px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all" data-filter="musik">Musik</button>
+        <button class="g-filter px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all" data-filter="olahraga">Olahraga</button>
+        <button class="g-filter px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all" data-filter="seminar">Seminar</button>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 auto-rows-[140px] sm:auto-rows-[170px] gap-3 sm:gap-4">
+        <div class="g-item group relative overflow-hidden rounded-2xl border border-slate-200/80 shadow-xs cursor-pointer row-span-2" data-cat="all musik">
+          <img src="assets/images/r-project-koplo-2027-cover.webp" alt="R Project Koplo 2027" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-3 text-white">
+            <span class="inline-block bg-[#38b6ff]/30 backdrop-blur-sm text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full mb-1">Festival Musik</span>
+            <p class="text-xs sm:text-sm font-bold leading-snug line-clamp-2">R Project Koplo 2027</p>
+          </div>
+        </div>
+        <div class="g-item group relative overflow-hidden rounded-2xl border border-slate-200/80 shadow-xs cursor-pointer " data-cat="all olahraga">
+          <div class="absolute inset-0 bg-gradient-to-br from-emerald-400 to-teal-600 group-hover:scale-105 transition-transform duration-500"></div><div class="absolute inset-0 flex items-center justify-center text-white/80"><i class="fa-solid fa-image text-4xl"></i></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-3 text-white">
+            <span class="inline-block bg-[#38b6ff]/30 backdrop-blur-sm text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full mb-1">Olahraga</span>
+            <p class="text-xs sm:text-sm font-bold leading-snug line-clamp-2">Bali Marathon Festival</p>
+          </div>
+        </div>
+        <div class="g-item group relative overflow-hidden rounded-2xl border border-slate-200/80 shadow-xs cursor-pointer " data-cat="all seminar">
+          <div class="absolute inset-0 bg-gradient-to-br from-sky-400 to-blue-600 group-hover:scale-105 transition-transform duration-500"></div><div class="absolute inset-0 flex items-center justify-center text-white/80"><i class="fa-solid fa-image text-4xl"></i></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-3 text-white">
+            <span class="inline-block bg-[#38b6ff]/30 backdrop-blur-sm text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full mb-1">Seminar</span>
+            <p class="text-xs sm:text-sm font-bold leading-snug line-clamp-2">UMKM Digital Summit</p>
+          </div>
+        </div>
+        <div class="g-item group relative overflow-hidden rounded-2xl border border-slate-200/80 shadow-xs cursor-pointer " data-cat="all musik">
+          <div class="absolute inset-0 bg-gradient-to-br from-rose-400 to-pink-600 group-hover:scale-105 transition-transform duration-500"></div><div class="absolute inset-0 flex items-center justify-center text-white/80"><i class="fa-solid fa-image text-4xl"></i></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-3 text-white">
+            <span class="inline-block bg-[#38b6ff]/30 backdrop-blur-sm text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full mb-1">Musik</span>
+            <p class="text-xs sm:text-sm font-bold leading-snug line-clamp-2">Dangdut Palace Nusantara</p>
+          </div>
+        </div>
+        <div class="g-item group relative overflow-hidden rounded-2xl border border-slate-200/80 shadow-xs cursor-pointer " data-cat="all olahraga">
+          <div class="absolute inset-0 bg-gradient-to-br from-cyan-400 to-sky-600 group-hover:scale-105 transition-transform duration-500"></div><div class="absolute inset-0 flex items-center justify-center text-white/80"><i class="fa-solid fa-image text-4xl"></i></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-3 text-white">
+            <span class="inline-block bg-[#38b6ff]/30 backdrop-blur-sm text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full mb-1">Olahraga</span>
+            <p class="text-xs sm:text-sm font-bold leading-snug line-clamp-2">Renon Fun Run Carnival</p>
+          </div>
+        </div>
+        <div class="g-item group relative overflow-hidden rounded-2xl border border-slate-200/80 shadow-xs cursor-pointer row-span-2" data-cat="all musik">
+          <div class="absolute inset-0 bg-gradient-to-br from-lime-400 to-green-600 group-hover:scale-105 transition-transform duration-500"></div><div class="absolute inset-0 flex items-center justify-center text-white/80"><i class="fa-solid fa-image text-4xl"></i></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-3 text-white">
+            <span class="inline-block bg-[#38b6ff]/30 backdrop-blur-sm text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full mb-1">Musik</span>
+            <p class="text-xs sm:text-sm font-bold leading-snug line-clamp-2">Elektra Dance Festival</p>
+          </div>
+        </div>
+        <div class="g-item group relative overflow-hidden rounded-2xl border border-slate-200/80 shadow-xs cursor-pointer " data-cat="all seminar">
+          <div class="absolute inset-0 bg-gradient-to-br from-violet-400 to-indigo-600 group-hover:scale-105 transition-transform duration-500"></div><div class="absolute inset-0 flex items-center justify-center text-white/80"><i class="fa-solid fa-image text-4xl"></i></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-3 text-white">
+            <span class="inline-block bg-[#38b6ff]/30 backdrop-blur-sm text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full mb-1">Seminar</span>
+            <p class="text-xs sm:text-sm font-bold leading-snug line-clamp-2">Kreator Konten Workshop</p>
+          </div>
+        </div>
+        <div class="g-item group relative overflow-hidden rounded-2xl border border-slate-200/80 shadow-xs cursor-pointer " data-cat="all musik">
+          <div class="absolute inset-0 bg-gradient-to-br from-amber-400 to-orange-500 group-hover:scale-105 transition-transform duration-500"></div><div class="absolute inset-0 flex items-center justify-center text-white/80"><i class="fa-solid fa-image text-4xl"></i></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-3 text-white">
+            <span class="inline-block bg-[#38b6ff]/30 backdrop-blur-sm text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full mb-1">Musik</span>
+            <p class="text-xs sm:text-sm font-bold leading-snug line-clamp-2">Bali Sunset Live Session</p>
+          </div>
+        </div>
+        <div class="g-item group relative overflow-hidden rounded-2xl border border-slate-200/80 shadow-xs cursor-pointer " data-cat="all olahraga">
+          <div class="absolute inset-0 bg-gradient-to-br from-orange-400 to-red-500 group-hover:scale-105 transition-transform duration-500"></div><div class="absolute inset-0 flex items-center justify-center text-white/80"><i class="fa-solid fa-image text-4xl"></i></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-3 text-white">
+            <span class="inline-block bg-[#38b6ff]/30 backdrop-blur-sm text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full mb-1">Olahraga</span>
+            <p class="text-xs sm:text-sm font-bold leading-snug line-clamp-2">Bali International Triathlon</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="bg-white border-t border-borderLight/80 py-10 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-borderLight/60">
+        <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+          <img src="assets/images/logo2.png" alt="Billio Logo" class="h-8 w-auto">
+          <span class="hidden sm:inline-block w-px h-4 bg-gray-300"></span>
+          <p class="text-xs text-textMuted max-w-sm"> Event Registration &amp; Management Platform </p>
+        </div>
+        <nav class="flex flex-wrap justify-center items-center gap-5 sm:gap-7 text-sm font-medium text-textDark">
+          <a class="hover:text-primary transition-colors" href="index.html">Beranda</a>
+          <a class="hover:text-primary transition-colors" href="layanan.html">Layanan</a>
+          <a class="hover:text-primary transition-colors" href="events.html">Kalender Event</a>
+          <a class="hover:text-primary transition-colors" href="galeri.html">Galeri</a>
+          <a class="hover:text-primary transition-colors" href="tentang-kami.html">Tentang Kami</a>
+          <a class="hover:text-primary transition-colors" href="check-registration.html">Cek Registrasi</a>
+        </nav>
+        <div class="flex items-center space-x-3">
+          <a href="https://www.instagram.com/billio.co.id/" target="_blank" rel="noopener" class="w-9 h-9 flex items-center justify-center rounded-full bg-surfaceAlt border border-borderLight text-textMuted hover:text-primary hover:border-primary transition-colors" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://api.whatsapp.com/send?phone=6281237728998" target="_blank" rel="noopener" class="w-9 h-9 flex items-center justify-center rounded-full bg-surfaceAlt border border-borderLight text-textMuted hover:text-primary hover:border-primary transition-colors" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-textMuted gap-3">
+        <p data-year>&#169; 2026 Billio (Aplikasi Wirausaha Nusantara). All rights reserved.</p>
+        <div class="flex items-center space-x-5"><span>Professional Experience · Efficient Cost · Seamless Registration</span></div>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/event-data.js"></script>
+  <script src="assets/js/main.js"></script>
+<style>
+.g-filter{border:1px solid #e2e8f0;color:#475569;background:#fff}
+.g-filter.is-active{background:linear-gradient(135deg,#38b6ff,#0284c7);color:#fff;border-color:transparent}
+</style>
+<script>
+(function(){var f=document.querySelectorAll(".g-filter");var items=document.querySelectorAll(".g-item");f.forEach(function(c){c.addEventListener("click",function(){f.forEach(function(x){x.classList.remove("is-active")});c.classList.add("is-active");var v=c.dataset.filter;items.forEach(function(it){it.style.display=(it.dataset.cat.indexOf(v)>-1)?"":"none";});});});})();
+</script>
+
+</body>
+</html>
